@@ -1,0 +1,1001 @@
+name,location,cuisines,rating,votes,cost_for_two,delivery_time
+Restaurant_0,MG Road,"South Indian, Chinese",3.7,3696,200,32
+Restaurant_1,HSR Layout,"Italian, Biryani",2.5,4229,400,26
+Restaurant_2,Whitefield,Italian,3.7,3091,1000,27
+Restaurant_3,MG Road,Beverages,3.4,3268,2000,47
+Restaurant_4,Jayanagar,Italian,4.8,2117,500,28
+Restaurant_5,JP Nagar,"South Indian, Chinese, Biryani",2.9,2943,700,44
+Restaurant_6,Whitefield,Fast Food,3.3,2839,2500,35
+Restaurant_7,Whitefield,"South Indian, Fast Food, Biryani",3.5,451,1000,29
+Restaurant_8,MG Road,"Biryani, Chinese",3.4,1569,1500,30
+Restaurant_9,Koramangala,"Biryani, Desserts",4.1,1751,1500,50
+Restaurant_10,Jayanagar,"Chinese, Biryani",3.0,635,500,31
+Restaurant_11,MG Road,"North Indian, Chinese, Street Food",3.0,3873,500,50
+Restaurant_12,Jayanagar,"Street Food, Desserts, Beverages",4.3,1700,500,33
+Restaurant_13,Jayanagar,"Fast Food, Street Food, Biryani",3.7,2791,700,51
+Restaurant_14,JP Nagar,Chinese,3.5,100,700,36
+Restaurant_15,Whitefield,South Indian,2.9,3016,2000,54
+Restaurant_16,HSR Layout,"Biryani, Italian, Fast Food",3.0,4312,2500,20
+Restaurant_17,JP Nagar,"Fast Food, Chinese",2.5,1098,300,48
+Restaurant_18,JP Nagar,"Biryani, Fast Food",2.7,4621,1500,23
+Restaurant_19,Jayanagar,"South Indian, Fast Food, North Indian",3.8,1190,200,42
+Restaurant_20,Marathahalli,"South Indian, Italian",4.6,1911,200,47
+Restaurant_21,Whitefield,"North Indian, Beverages, Italian",3.2,4500,500,35
+Restaurant_22,Koramangala,"Fast Food, South Indian",3.3,196,1500,31
+Restaurant_23,JP Nagar,"Italian, Street Food",2.8,1607,300,40
+Restaurant_24,HSR Layout,Biryani,3.4,3418,300,36
+Restaurant_25,Marathahalli,Desserts,2.6,3757,200,59
+Restaurant_26,Marathahalli,"Beverages, Street Food, Biryani",4.7,2680,300,32
+Restaurant_27,Koramangala,Street Food,4.1,4835,1500,51
+Restaurant_28,JP Nagar,"Chinese, Italian",4.9,249,2500,56
+Restaurant_29,HSR Layout,"Fast Food, South Indian",4.6,2590,1000,34
+Restaurant_30,Whitefield,"North Indian, Biryani, Beverages",3.6,4246,300,31
+Restaurant_31,Indiranagar,"Fast Food, Beverages",3.7,148,2500,34
+Restaurant_32,HSR Layout,"North Indian, Italian",3.0,2516,1500,53
+Restaurant_33,Koramangala,Chinese,3.6,4175,200,25
+Restaurant_34,Marathahalli,"Biryani, Desserts",4.7,4490,2500,36
+Restaurant_35,Whitefield,"Desserts, Chinese",2.6,4735,300,39
+Restaurant_36,HSR Layout,Fast Food,4.6,2255,500,28
+Restaurant_37,Indiranagar,"Chinese, Street Food, Biryani",3.3,4310,2500,24
+Restaurant_38,Indiranagar,"Italian, Beverages, Biryani",4.7,1759,500,42
+Restaurant_39,Jayanagar,Desserts,4.8,577,400,52
+Restaurant_40,Jayanagar,Fast Food,4.1,4910,200,57
+Restaurant_41,MG Road,"Beverages, Fast Food",4.1,891,1500,33
+Restaurant_42,Koramangala,"Chinese, Fast Food, Desserts",3.6,649,1000,36
+Restaurant_43,JP Nagar,"North Indian, South Indian, Fast Food",4.5,3971,500,38
+Restaurant_44,HSR Layout,"Chinese, Desserts",4.8,4430,1000,52
+Restaurant_45,HSR Layout,"South Indian, Chinese, Street Food",4.4,4547,1000,20
+Restaurant_46,JP Nagar,"Italian, Chinese, Street Food",4.0,4909,500,32
+Restaurant_47,MG Road,"South Indian, Italian",4.0,2345,1000,46
+Restaurant_48,Marathahalli,Desserts,4.5,4331,2000,25
+Restaurant_49,Marathahalli,"North Indian, Italian",3.8,2995,400,25
+Restaurant_50,MG Road,"Beverages, Italian, Fast Food",4.4,569,500,52
+Restaurant_51,Marathahalli,Street Food,3.7,723,200,49
+Restaurant_52,Jayanagar,Fast Food,2.6,4603,500,54
+Restaurant_53,HSR Layout,Biryani,3.4,3998,2500,42
+Restaurant_54,MG Road,Biryani,3.6,266,2000,29
+Restaurant_55,HSR Layout,Desserts,2.8,586,500,38
+Restaurant_56,JP Nagar,"Fast Food, Beverages",2.7,47,1500,47
+Restaurant_57,Indiranagar,"South Indian, Street Food, Italian",3.8,2082,400,42
+Restaurant_58,Jayanagar,Street Food,2.7,4515,2500,23
+Restaurant_59,Whitefield,Beverages,3.2,470,500,39
+Restaurant_60,Jayanagar,Biryani,4.3,1450,300,38
+Restaurant_61,MG Road,"Italian, Fast Food",4.8,4488,700,46
+Restaurant_62,Whitefield,"Beverages, Chinese, Italian",4.2,1842,300,53
+Restaurant_63,Indiranagar,"Biryani, Street Food, Desserts",4.9,4674,1000,23
+Restaurant_64,MG Road,"Desserts, Beverages",4.2,3409,200,57
+Restaurant_65,Koramangala,Desserts,3.2,442,1000,26
+Restaurant_66,HSR Layout,"Street Food, Desserts, South Indian",4.1,4161,500,26
+Restaurant_67,Indiranagar,"Italian, Beverages",4.2,1761,400,45
+Restaurant_68,HSR Layout,"Desserts, Fast Food",3.4,2057,300,45
+Restaurant_69,Marathahalli,Desserts,2.5,2850,1500,38
+Restaurant_70,Koramangala,North Indian,4.2,266,2500,28
+Restaurant_71,Koramangala,Fast Food,2.6,681,400,39
+Restaurant_72,Indiranagar,"Italian, Biryani",4.0,499,1000,35
+Restaurant_73,Koramangala,Biryani,2.9,3724,2500,36
+Restaurant_74,Whitefield,Biryani,3.9,2106,300,41
+Restaurant_75,Koramangala,Desserts,3.7,1692,1500,32
+Restaurant_76,HSR Layout,Street Food,2.5,4421,700,31
+Restaurant_77,HSR Layout,"Fast Food, Biryani, Italian",3.4,2470,700,29
+Restaurant_78,MG Road,"Italian, Street Food, Chinese",3.9,4539,1500,20
+Restaurant_79,HSR Layout,Street Food,4.5,3922,2500,51
+Restaurant_80,MG Road,"Desserts, Italian",4.6,1985,500,49
+Restaurant_81,HSR Layout,"Desserts, South Indian, Italian",3.7,3226,2500,27
+Restaurant_82,Whitefield,"Chinese, South Indian",4.2,1399,2500,40
+Restaurant_83,JP Nagar,"Beverages, Desserts, South Indian",3.3,4525,500,41
+Restaurant_84,MG Road,Chinese,3.3,3866,400,37
+Restaurant_85,Jayanagar,Italian,3.0,1594,300,21
+Restaurant_86,Marathahalli,"North Indian, Biryani, Desserts",3.8,4949,2500,28
+Restaurant_87,Indiranagar,"Desserts, South Indian, Biryani",3.3,2973,300,22
+Restaurant_88,HSR Layout,South Indian,2.7,4539,1000,45
+Restaurant_89,Koramangala,Chinese,4.1,986,700,40
+Restaurant_90,JP Nagar,"Fast Food, Biryani, Desserts",4.2,3374,700,49
+Restaurant_91,HSR Layout,"Fast Food, Biryani",3.4,55,500,47
+Restaurant_92,Koramangala,"North Indian, Biryani, Beverages",2.7,1203,1000,55
+Restaurant_93,Marathahalli,"Biryani, South Indian, Street Food",3.5,3352,700,45
+Restaurant_94,Marathahalli,"Biryani, Italian, Street Food",3.6,4522,500,53
+Restaurant_95,Marathahalli,Chinese,4.1,4953,2500,27
+Restaurant_96,Koramangala,"Fast Food, North Indian, Italian",3.3,256,1000,29
+Restaurant_97,HSR Layout,"Chinese, Street Food, Italian",4.1,3229,400,33
+Restaurant_98,Marathahalli,Street Food,4.6,4335,1000,59
+Restaurant_99,Whitefield,"Street Food, South Indian, Biryani",3.1,801,200,34
+Restaurant_100,MG Road,"Italian, Chinese",4.8,646,700,36
+Restaurant_101,Koramangala,"Desserts, South Indian",3.4,3785,1000,37
+Restaurant_102,Koramangala,Street Food,3.1,2431,2000,51
+Restaurant_103,HSR Layout,Beverages,3.5,4843,2500,57
+Restaurant_104,Koramangala,Biryani,2.7,1098,400,42
+Restaurant_105,Koramangala,Italian,2.8,4193,300,42
+Restaurant_106,Marathahalli,"Beverages, Italian, Desserts",3.5,3169,500,54
+Restaurant_107,HSR Layout,"Beverages, Italian",4.3,722,2000,58
+Restaurant_108,Marathahalli,"Chinese, Italian, South Indian",4.7,4706,2000,34
+Restaurant_109,MG Road,"South Indian, Desserts",4.1,3654,400,43
+Restaurant_110,JP Nagar,Italian,2.8,3900,500,47
+Restaurant_111,MG Road,"Street Food, Beverages",4.1,2596,400,35
+Restaurant_112,JP Nagar,"Chinese, South Indian",4.0,4319,300,35
+Restaurant_113,Marathahalli,Desserts,4.4,2118,500,59
+Restaurant_114,MG Road,"South Indian, Italian",4.5,4803,1000,58
+Restaurant_115,HSR Layout,"Desserts, North Indian, Biryani",4.6,3624,700,25
+Restaurant_116,Indiranagar,"Beverages, North Indian, Biryani",3.5,1252,400,21
+Restaurant_117,Marathahalli,"Desserts, Chinese",4.2,2069,300,32
+Restaurant_118,JP Nagar,"Street Food, Italian, Fast Food",3.1,3496,2500,28
+Restaurant_119,Whitefield,"North Indian, Biryani, Italian",4.9,4342,200,53
+Restaurant_120,JP Nagar,Desserts,2.9,3820,2500,36
+Restaurant_121,Whitefield,"Biryani, Beverages",2.5,3910,200,46
+Restaurant_122,Koramangala,"Desserts, North Indian",2.9,2615,1500,48
+Restaurant_123,MG Road,Fast Food,4.4,4752,1000,56
+Restaurant_124,Whitefield,"Italian, Biryani",3.6,3044,1500,41
+Restaurant_125,JP Nagar,Fast Food,3.6,4578,400,43
+Restaurant_126,Koramangala,"Street Food, Beverages",4.8,4217,400,26
+Restaurant_127,Indiranagar,Biryani,4.7,4061,200,53
+Restaurant_128,HSR Layout,Italian,3.2,3373,500,31
+Restaurant_129,HSR Layout,Desserts,3.0,4031,300,42
+Restaurant_130,HSR Layout,"Chinese, South Indian, Street Food",4.5,1855,2000,34
+Restaurant_131,Whitefield,"Desserts, Street Food, North Indian",4.7,392,400,52
+Restaurant_132,Indiranagar,"Street Food, Biryani",3.8,4122,1500,32
+Restaurant_133,Whitefield,North Indian,4.0,4598,1500,42
+Restaurant_134,MG Road,Fast Food,3.1,3820,2500,57
+Restaurant_135,Whitefield,"Beverages, South Indian",4.4,1906,1000,51
+Restaurant_136,Indiranagar,"Beverages, Desserts, Chinese",4.0,1519,200,54
+Restaurant_137,Indiranagar,"Street Food, Chinese",3.7,4222,2000,20
+Restaurant_138,MG Road,Fast Food,2.6,1588,200,24
+Restaurant_139,Indiranagar,"North Indian, Chinese",4.7,889,400,32
+Restaurant_140,JP Nagar,"Biryani, Beverages, Chinese",4.0,2172,700,24
+Restaurant_141,Indiranagar,"Beverages, Chinese, Fast Food",3.0,1582,2000,51
+Restaurant_142,HSR Layout,"North Indian, Beverages",4.0,1658,2500,40
+Restaurant_143,JP Nagar,"Biryani, Desserts",4.1,4749,1500,43
+Restaurant_144,JP Nagar,"Biryani, Desserts",3.8,1369,2500,37
+Restaurant_145,MG Road,"North Indian, Desserts, South Indian",4.2,4441,400,40
+Restaurant_146,Jayanagar,"Fast Food, Biryani",3.9,2979,700,29
+Restaurant_147,Jayanagar,"Chinese, Beverages, South Indian",4.8,3970,2000,43
+Restaurant_148,Indiranagar,"North Indian, Chinese, South Indian",2.6,3821,200,59
+Restaurant_149,JP Nagar,"Desserts, Biryani",2.8,4252,2000,40
+Restaurant_150,Jayanagar,"North Indian, Biryani",2.9,4227,1500,44
+Restaurant_151,Jayanagar,Desserts,4.2,90,200,42
+Restaurant_152,Indiranagar,"Beverages, Street Food",4.0,2742,1000,41
+Restaurant_153,Jayanagar,"North Indian, Italian",4.6,2719,200,23
+Restaurant_154,Whitefield,"Italian, Biryani, Beverages",4.3,2432,300,53
+Restaurant_155,Koramangala,"South Indian, Street Food",3.7,3651,700,25
+Restaurant_156,MG Road,"Street Food, North Indian, Fast Food",4.9,4609,300,47
+Restaurant_157,Koramangala,Desserts,3.1,677,200,50
+Restaurant_158,Indiranagar,Chinese,4.5,2506,1000,54
+Restaurant_159,HSR Layout,"North Indian, Italian, Street Food",3.5,3509,2000,58
+Restaurant_160,MG Road,Desserts,4.1,3508,2000,42
+Restaurant_161,Indiranagar,Italian,4.2,1454,2000,25
+Restaurant_162,JP Nagar,"Biryani, North Indian",4.0,1355,1000,35
+Restaurant_163,HSR Layout,"North Indian, Fast Food",2.8,1199,400,21
+Restaurant_164,Koramangala,"Beverages, North Indian, Desserts",3.6,468,200,43
+Restaurant_165,Indiranagar,Fast Food,3.8,1222,300,36
+Restaurant_166,JP Nagar,"Street Food, Beverages",4.5,4569,700,20
+Restaurant_167,MG Road,"Beverages, Biryani",3.6,921,700,25
+Restaurant_168,MG Road,South Indian,4.7,1035,200,24
+Restaurant_169,Marathahalli,"Chinese, Biryani",3.6,2421,200,48
+Restaurant_170,JP Nagar,Italian,3.8,81,2500,31
+Restaurant_171,Whitefield,"Street Food, Italian",4.4,2695,300,58
+Restaurant_172,Jayanagar,"South Indian, Fast Food, Italian",3.9,1203,1500,22
+Restaurant_173,HSR Layout,"South Indian, Desserts",4.8,1858,500,20
+Restaurant_174,JP Nagar,Street Food,4.1,2394,1500,46
+Restaurant_175,Marathahalli,"Italian, Biryani",3.8,2032,2000,43
+Restaurant_176,Jayanagar,Desserts,2.6,3751,700,38
+Restaurant_177,Jayanagar,"Italian, Biryani, North Indian",3.5,4758,200,27
+Restaurant_178,Indiranagar,"Desserts, South Indian, North Indian",3.2,1308,500,21
+Restaurant_179,Jayanagar,"North Indian, Biryani, Street Food",4.3,4112,400,49
+Restaurant_180,Whitefield,"Desserts, South Indian",3.0,914,700,49
+Restaurant_181,MG Road,"Desserts, Chinese, North Indian",3.0,3036,1000,58
+Restaurant_182,Marathahalli,"Beverages, Biryani",3.0,2038,300,51
+Restaurant_183,Jayanagar,"Chinese, Street Food, Desserts",2.8,4721,1500,20
+Restaurant_184,Indiranagar,"Biryani, Desserts",3.2,2630,400,57
+Restaurant_185,Whitefield,"Italian, Street Food",4.6,2656,200,32
+Restaurant_186,Koramangala,"Fast Food, Biryani",4.4,4875,400,30
+Restaurant_187,MG Road,"Street Food, Desserts",4.3,2299,2500,29
+Restaurant_188,MG Road,"Fast Food, Desserts",4.4,3882,1000,45
+Restaurant_189,Marathahalli,"Biryani, South Indian, Italian",3.1,1495,1000,39
+Restaurant_190,MG Road,"Chinese, Fast Food, Biryani",4.6,3161,500,36
+Restaurant_191,Jayanagar,"Fast Food, Desserts, North Indian",2.8,1450,2000,36
+Restaurant_192,Indiranagar,Street Food,3.3,775,700,23
+Restaurant_193,MG Road,"South Indian, Street Food",3.9,4489,1500,24
+Restaurant_194,MG Road,Street Food,2.7,2448,2500,42
+Restaurant_195,Koramangala,Street Food,4.3,4102,700,29
+Restaurant_196,Koramangala,"Biryani, Chinese, North Indian",3.4,4793,700,47
+Restaurant_197,HSR Layout,"Beverages, Chinese",4.4,1159,500,52
+Restaurant_198,Whitefield,Fast Food,3.7,3575,1000,45
+Restaurant_199,Jayanagar,"South Indian, Street Food, North Indian",2.9,4152,300,48
+Restaurant_200,MG Road,"North Indian, Street Food",4.3,1982,400,46
+Restaurant_201,JP Nagar,Chinese,3.1,2676,200,37
+Restaurant_202,MG Road,Chinese,3.7,473,300,59
+Restaurant_203,Indiranagar,Biryani,2.7,4228,300,29
+Restaurant_204,HSR Layout,"North Indian, Fast Food",4.0,2191,2000,24
+Restaurant_205,Whitefield,Chinese,4.1,1652,2000,29
+Restaurant_206,JP Nagar,"North Indian, Street Food, Beverages",3.4,3898,300,40
+Restaurant_207,HSR Layout,"Fast Food, North Indian",4.8,850,1000,43
+Restaurant_208,Marathahalli,"Chinese, Beverages",4.6,2664,700,57
+Restaurant_209,Whitefield,South Indian,4.2,4128,400,22
+Restaurant_210,MG Road,Chinese,4.2,575,700,59
+Restaurant_211,MG Road,Biryani,3.1,974,700,50
+Restaurant_212,Whitefield,"Italian, North Indian",4.1,2292,700,56
+Restaurant_213,MG Road,"Fast Food, Italian, Biryani",3.0,1005,400,21
+Restaurant_214,Jayanagar,"Street Food, Fast Food, Biryani",2.8,1197,400,21
+Restaurant_215,Whitefield,Desserts,4.9,4931,500,58
+Restaurant_216,HSR Layout,Chinese,4.0,4321,1500,53
+Restaurant_217,Whitefield,"South Indian, North Indian",3.5,3264,300,39
+Restaurant_218,JP Nagar,"North Indian, Fast Food",3.2,666,500,52
+Restaurant_219,MG Road,"North Indian, Fast Food",3.9,2992,500,23
+Restaurant_220,Jayanagar,"Fast Food, Chinese, Biryani",2.6,1123,200,30
+Restaurant_221,Jayanagar,Desserts,2.7,4416,2000,24
+Restaurant_222,Marathahalli,"North Indian, Chinese, Biryani",2.6,566,200,44
+Restaurant_223,HSR Layout,"Desserts, Street Food",3.7,3029,2000,56
+Restaurant_224,Koramangala,Fast Food,3.9,2314,1500,53
+Restaurant_225,Koramangala,Chinese,2.6,2590,2500,28
+Restaurant_226,Whitefield,"Fast Food, Biryani, Beverages",4.2,61,2000,25
+Restaurant_227,Marathahalli,"South Indian, Desserts, Italian",3.1,1371,700,37
+Restaurant_228,Indiranagar,Fast Food,4.1,1204,2000,33
+Restaurant_229,Whitefield,"Chinese, Street Food, South Indian",4.9,4029,400,38
+Restaurant_230,Marathahalli,"South Indian, North Indian",4.2,3148,1500,33
+Restaurant_231,HSR Layout,"North Indian, Fast Food",4.6,1658,500,59
+Restaurant_232,HSR Layout,Fast Food,4.8,681,700,36
+Restaurant_233,HSR Layout,Chinese,3.7,787,2500,54
+Restaurant_234,HSR Layout,"North Indian, Italian, Biryani",4.2,4937,1500,48
+Restaurant_235,HSR Layout,Desserts,4.5,2289,500,36
+Restaurant_236,Marathahalli,Beverages,3.4,3032,1000,27
+Restaurant_237,Marathahalli,"Beverages, Biryani",3.1,1870,1500,20
+Restaurant_238,Jayanagar,Desserts,4.8,3149,2500,55
+Restaurant_239,JP Nagar,"North Indian, South Indian",4.2,1084,500,26
+Restaurant_240,Koramangala,"Biryani, South Indian",3.0,1726,400,24
+Restaurant_241,MG Road,"Street Food, North Indian",3.6,1293,2000,43
+Restaurant_242,HSR Layout,"South Indian, Italian, Street Food",4.4,4696,200,47
+Restaurant_243,Indiranagar,"Street Food, South Indian, North Indian",3.8,1996,2500,36
+Restaurant_244,MG Road,Italian,4.1,2643,200,56
+Restaurant_245,Marathahalli,"Biryani, Italian, Desserts",4.3,1011,300,39
+Restaurant_246,Indiranagar,"Desserts, Chinese, Street Food",4.0,1056,2000,22
+Restaurant_247,Indiranagar,"Biryani, Chinese",3.8,2186,2500,56
+Restaurant_248,Indiranagar,"Fast Food, Beverages, South Indian",4.3,2348,1500,45
+Restaurant_249,Jayanagar,"Beverages, Biryani, North Indian",4.2,1865,400,34
+Restaurant_250,Marathahalli,North Indian,4.0,510,1500,27
+Restaurant_251,Indiranagar,Biryani,3.4,2243,1000,32
+Restaurant_252,HSR Layout,Chinese,3.5,4584,300,22
+Restaurant_253,Whitefield,"Beverages, Fast Food, Biryani",4.8,2549,400,20
+Restaurant_254,Indiranagar,"Biryani, South Indian",2.8,4618,700,28
+Restaurant_255,Jayanagar,"Beverages, Fast Food",3.1,3724,500,50
+Restaurant_256,MG Road,"Biryani, Chinese, South Indian",3.7,2342,300,45
+Restaurant_257,Marathahalli,"Biryani, South Indian, North Indian",4.5,610,500,36
+Restaurant_258,JP Nagar,Italian,2.9,4294,2000,53
+Restaurant_259,Jayanagar,South Indian,3.2,998,700,28
+Restaurant_260,Indiranagar,"Biryani, Italian, Fast Food",2.7,1891,700,32
+Restaurant_261,Marathahalli,Chinese,4.2,4493,400,24
+Restaurant_262,Whitefield,"Biryani, Beverages, Desserts",3.1,1764,2000,32
+Restaurant_263,Indiranagar,"Beverages, Chinese",3.4,2474,1000,20
+Restaurant_264,Jayanagar,"North Indian, Street Food",3.6,2233,300,44
+Restaurant_265,Koramangala,"Italian, South Indian",4.6,4492,300,23
+Restaurant_266,HSR Layout,"Biryani, Desserts",3.5,1504,2500,55
+Restaurant_267,JP Nagar,"North Indian, Italian, Desserts",2.8,862,1500,29
+Restaurant_268,MG Road,"Desserts, Fast Food",3.8,461,2500,47
+Restaurant_269,Jayanagar,"Street Food, South Indian",4.8,2334,1000,25
+Restaurant_270,Marathahalli,Desserts,4.0,1768,700,46
+Restaurant_271,JP Nagar,"Fast Food, Chinese, South Indian",4.9,4318,200,31
+Restaurant_272,JP Nagar,"Beverages, Chinese",4.5,3363,1000,22
+Restaurant_273,JP Nagar,"Biryani, Chinese",2.6,4146,1000,52
+Restaurant_274,Indiranagar,North Indian,4.1,4705,400,29
+Restaurant_275,HSR Layout,"Beverages, North Indian, Italian",3.2,3348,400,50
+Restaurant_276,Indiranagar,Chinese,3.8,2598,400,34
+Restaurant_277,Marathahalli,Beverages,3.2,1792,400,26
+Restaurant_278,Indiranagar,"Beverages, Biryani",3.3,3530,1500,55
+Restaurant_279,Koramangala,"Biryani, Street Food, Beverages",4.7,1789,300,33
+Restaurant_280,HSR Layout,Biryani,3.0,3142,300,33
+Restaurant_281,HSR Layout,Desserts,4.6,3583,400,22
+Restaurant_282,Marathahalli,"Fast Food, North Indian",2.6,3228,1500,22
+Restaurant_283,MG Road,"South Indian, Italian",2.7,3767,400,41
+Restaurant_284,Koramangala,"Beverages, South Indian",4.6,4026,1500,38
+Restaurant_285,Jayanagar,"Chinese, Fast Food, Street Food",4.0,2847,2500,54
+Restaurant_286,Indiranagar,"Fast Food, South Indian",4.3,2391,500,31
+Restaurant_287,Whitefield,Street Food,3.0,4249,1500,24
+Restaurant_288,Indiranagar,Italian,3.8,3946,2500,29
+Restaurant_289,JP Nagar,"North Indian, Biryani",4.3,4438,2000,52
+Restaurant_290,Indiranagar,Fast Food,4.0,1429,2000,32
+Restaurant_291,Jayanagar,"Fast Food, Biryani, Italian",3.6,4160,2500,54
+Restaurant_292,Indiranagar,"Biryani, Italian, Street Food",4.8,1340,700,51
+Restaurant_293,Koramangala,"South Indian, Beverages, Chinese",4.1,2927,700,30
+Restaurant_294,Koramangala,"Italian, Biryani, Desserts",4.7,1456,400,57
+Restaurant_295,HSR Layout,South Indian,4.3,1450,700,43
+Restaurant_296,Marathahalli,Street Food,4.3,3754,2000,54
+Restaurant_297,MG Road,"Chinese, Beverages, Street Food",2.7,2854,700,38
+Restaurant_298,Whitefield,"Italian, Street Food, Chinese",3.4,4185,500,25
+Restaurant_299,JP Nagar,Fast Food,4.6,874,2000,59
+Restaurant_300,Indiranagar,South Indian,3.1,481,1500,54
+Restaurant_301,Indiranagar,"Chinese, South Indian, North Indian",2.8,1512,1000,23
+Restaurant_302,Jayanagar,South Indian,3.3,4694,700,52
+Restaurant_303,Marathahalli,"Italian, North Indian, South Indian",3.0,1420,700,32
+Restaurant_304,Koramangala,Street Food,4.7,3780,300,55
+Restaurant_305,Whitefield,"Street Food, Chinese, North Indian",4.6,1915,500,38
+Restaurant_306,HSR Layout,South Indian,3.7,4669,2000,31
+Restaurant_307,Koramangala,"Chinese, Italian",2.6,4011,2000,30
+Restaurant_308,JP Nagar,"Desserts, Biryani, North Indian",4.2,3514,200,25
+Restaurant_309,Marathahalli,"Biryani, South Indian",4.0,3493,300,31
+Restaurant_310,JP Nagar,"Beverages, North Indian",4.8,4572,700,46
+Restaurant_311,MG Road,Fast Food,3.8,608,2500,44
+Restaurant_312,HSR Layout,"Desserts, Street Food",3.3,1001,1500,22
+Restaurant_313,MG Road,South Indian,3.7,1942,700,22
+Restaurant_314,Jayanagar,Beverages,4.9,2794,200,39
+Restaurant_315,JP Nagar,"Italian, Fast Food, Biryani",4.2,3051,1000,47
+Restaurant_316,Jayanagar,South Indian,4.1,76,2000,42
+Restaurant_317,Indiranagar,"Fast Food, Biryani, Desserts",3.1,3408,1500,22
+Restaurant_318,MG Road,South Indian,4.3,2760,300,43
+Restaurant_319,Marathahalli,Biryani,4.3,479,700,59
+Restaurant_320,JP Nagar,"Biryani, Chinese",3.3,1734,500,25
+Restaurant_321,Whitefield,"Street Food, Desserts",3.7,3995,2500,39
+Restaurant_322,HSR Layout,Biryani,3.2,1641,200,30
+Restaurant_323,Koramangala,Fast Food,3.1,784,1000,51
+Restaurant_324,Marathahalli,"Beverages, Biryani",2.6,3022,400,46
+Restaurant_325,Marathahalli,Italian,3.2,2513,2500,40
+Restaurant_326,Jayanagar,"Chinese, Fast Food, Desserts",3.8,1496,700,32
+Restaurant_327,MG Road,"Chinese, Beverages, South Indian",2.5,4029,1000,41
+Restaurant_328,JP Nagar,"Desserts, Biryani",3.2,4237,2500,54
+Restaurant_329,JP Nagar,"Beverages, South Indian",4.6,939,2500,41
+Restaurant_330,Indiranagar,"Beverages, South Indian, Chinese",3.9,3022,2000,47
+Restaurant_331,Indiranagar,South Indian,4.0,1515,2500,40
+Restaurant_332,HSR Layout,"Biryani, North Indian",3.5,4739,500,37
+Restaurant_333,Jayanagar,Chinese,4.1,2954,1000,50
+Restaurant_334,Marathahalli,"Street Food, Biryani, Chinese",3.0,2829,700,56
+Restaurant_335,JP Nagar,"North Indian, Biryani, Beverages",4.5,1194,700,40
+Restaurant_336,Whitefield,"Italian, North Indian, Fast Food",2.8,298,500,33
+Restaurant_337,Jayanagar,"North Indian, Italian",4.1,1821,300,44
+Restaurant_338,HSR Layout,"Biryani, Fast Food",3.3,537,1000,46
+Restaurant_339,HSR Layout,Chinese,4.3,926,2500,59
+Restaurant_340,Jayanagar,North Indian,3.8,1718,200,42
+Restaurant_341,HSR Layout,Biryani,3.6,3584,1500,50
+Restaurant_342,Jayanagar,"Biryani, South Indian, Desserts",2.9,3329,1000,48
+Restaurant_343,Koramangala,"Desserts, Italian, South Indian",4.0,1416,400,49
+Restaurant_344,Jayanagar,"Fast Food, Italian",4.8,1251,200,45
+Restaurant_345,MG Road,South Indian,4.5,3143,500,39
+Restaurant_346,Jayanagar,"Street Food, North Indian",2.6,808,2500,57
+Restaurant_347,HSR Layout,Chinese,3.4,1533,300,38
+Restaurant_348,JP Nagar,"Street Food, North Indian, Biryani",4.7,4117,400,46
+Restaurant_349,MG Road,"South Indian, Street Food, Biryani",3.7,4938,300,44
+Restaurant_350,HSR Layout,"Fast Food, Street Food",4.1,2898,300,59
+Restaurant_351,Indiranagar,"South Indian, Desserts, Biryani",4.7,2700,2000,57
+Restaurant_352,Indiranagar,South Indian,4.6,4101,400,42
+Restaurant_353,JP Nagar,"Fast Food, North Indian, Chinese",3.7,1251,1500,48
+Restaurant_354,JP Nagar,"Street Food, Desserts",3.6,700,2000,34
+Restaurant_355,MG Road,"Beverages, North Indian",3.3,537,400,22
+Restaurant_356,Koramangala,"South Indian, Biryani, Desserts",4.2,1505,300,29
+Restaurant_357,JP Nagar,Desserts,3.2,3835,2000,34
+Restaurant_358,Indiranagar,"Desserts, Chinese, Fast Food",3.1,2903,400,35
+Restaurant_359,Jayanagar,"Street Food, South Indian",3.4,902,1500,36
+Restaurant_360,HSR Layout,"Beverages, Fast Food",2.9,396,200,38
+Restaurant_361,Indiranagar,"Desserts, North Indian",4.2,1259,1000,30
+Restaurant_362,Indiranagar,"South Indian, Fast Food, North Indian",4.0,2538,2500,24
+Restaurant_363,Koramangala,South Indian,3.7,4513,400,24
+Restaurant_364,MG Road,"Italian, Chinese, Fast Food",3.4,3538,1500,33
+Restaurant_365,MG Road,"North Indian, Street Food",4.7,907,1000,45
+Restaurant_366,Marathahalli,"North Indian, Desserts",2.6,720,2000,27
+Restaurant_367,Koramangala,"Italian, Desserts",4.3,3705,400,24
+Restaurant_368,Jayanagar,Street Food,4.7,2696,400,26
+Restaurant_369,MG Road,Chinese,3.6,4522,500,35
+Restaurant_370,HSR Layout,Beverages,3.8,425,400,33
+Restaurant_371,JP Nagar,"South Indian, Biryani",4.8,1481,2500,56
+Restaurant_372,Koramangala,"Street Food, Biryani",3.0,4190,500,23
+Restaurant_373,JP Nagar,"Desserts, South Indian, Fast Food",3.7,4272,1000,55
+Restaurant_374,Indiranagar,"South Indian, Biryani, Chinese",3.6,2441,2000,36
+Restaurant_375,HSR Layout,Biryani,3.1,2525,2000,55
+Restaurant_376,HSR Layout,"Street Food, Desserts",4.5,1105,700,25
+Restaurant_377,Indiranagar,Beverages,4.7,819,700,35
+Restaurant_378,Koramangala,"Chinese, Biryani",4.4,3054,1000,48
+Restaurant_379,Indiranagar,"Italian, Biryani, North Indian",3.0,1002,1500,55
+Restaurant_380,JP Nagar,"South Indian, Biryani",2.7,1291,1500,57
+Restaurant_381,Marathahalli,Italian,4.0,4380,500,56
+Restaurant_382,HSR Layout,"Street Food, Chinese",2.6,1783,1000,29
+Restaurant_383,Whitefield,"Beverages, Biryani, South Indian",4.1,3571,1500,55
+Restaurant_384,Whitefield,Chinese,3.8,3826,700,48
+Restaurant_385,JP Nagar,"Beverages, Street Food, Desserts",4.1,1766,700,33
+Restaurant_386,Jayanagar,"Biryani, Chinese",3.9,2383,300,23
+Restaurant_387,MG Road,"South Indian, Street Food",3.5,2586,1500,55
+Restaurant_388,Indiranagar,Beverages,3.0,901,1000,32
+Restaurant_389,Indiranagar,South Indian,3.2,4194,200,37
+Restaurant_390,Jayanagar,North Indian,3.8,717,500,52
+Restaurant_391,Jayanagar,"Desserts, Street Food",4.1,2407,400,40
+Restaurant_392,JP Nagar,"Beverages, Biryani",4.4,4492,400,35
+Restaurant_393,JP Nagar,"Biryani, Fast Food",4.3,2144,1500,34
+Restaurant_394,Jayanagar,"South Indian, Beverages, Chinese",4.8,2364,500,24
+Restaurant_395,HSR Layout,Desserts,3.2,4545,2000,25
+Restaurant_396,JP Nagar,"Fast Food, Beverages",2.7,986,2500,57
+Restaurant_397,Marathahalli,North Indian,3.3,744,400,22
+Restaurant_398,JP Nagar,Italian,4.3,2478,700,31
+Restaurant_399,Indiranagar,Street Food,3.6,2550,500,55
+Restaurant_400,JP Nagar,"North Indian, South Indian",4.5,642,1000,52
+Restaurant_401,HSR Layout,"Biryani, Desserts",3.8,4278,500,55
+Restaurant_402,Jayanagar,"Biryani, North Indian, Chinese",4.7,4109,2000,52
+Restaurant_403,Indiranagar,"Biryani, Desserts, Street Food",4.8,2911,400,50
+Restaurant_404,JP Nagar,"Street Food, North Indian, Italian",2.7,1673,700,40
+Restaurant_405,HSR Layout,"Street Food, Desserts, Biryani",3.6,2025,200,46
+Restaurant_406,Marathahalli,Chinese,4.0,3191,1000,46
+Restaurant_407,JP Nagar,"North Indian, Street Food, Desserts",3.1,4073,700,27
+Restaurant_408,HSR Layout,Desserts,3.5,2640,2000,56
+Restaurant_409,Marathahalli,Fast Food,4.1,3882,2500,51
+Restaurant_410,Jayanagar,Street Food,3.0,1064,2000,45
+Restaurant_411,JP Nagar,"Biryani, Fast Food, Beverages",3.9,390,2000,21
+Restaurant_412,Marathahalli,Italian,4.2,3092,400,31
+Restaurant_413,Indiranagar,"Desserts, Biryani",2.7,2401,500,41
+Restaurant_414,Jayanagar,Chinese,3.7,1602,500,36
+Restaurant_415,Indiranagar,Italian,3.1,4271,700,26
+Restaurant_416,Whitefield,Fast Food,4.2,2757,2500,23
+Restaurant_417,Koramangala,"Chinese, Biryani, Desserts",3.0,2399,2500,56
+Restaurant_418,JP Nagar,"Street Food, Beverages, South Indian",4.6,3563,200,57
+Restaurant_419,Marathahalli,"Desserts, Biryani, South Indian",3.5,3037,2000,51
+Restaurant_420,Koramangala,"Street Food, Italian",3.0,1217,200,30
+Restaurant_421,Koramangala,"South Indian, Chinese, Fast Food",3.6,3863,300,20
+Restaurant_422,Marathahalli,"Fast Food, Street Food",3.5,554,1500,44
+Restaurant_423,Jayanagar,"Beverages, North Indian, Chinese",3.5,3091,2000,43
+Restaurant_424,JP Nagar,"Chinese, North Indian, Fast Food",3.9,3673,200,36
+Restaurant_425,Whitefield,Italian,3.8,2249,400,27
+Restaurant_426,Indiranagar,"Chinese, South Indian, North Indian",2.9,2377,1500,46
+Restaurant_427,HSR Layout,"North Indian, Fast Food, Beverages",2.7,3783,2500,37
+Restaurant_428,Indiranagar,Italian,4.3,2637,2000,46
+Restaurant_429,HSR Layout,"South Indian, Fast Food, Biryani",3.8,3941,2000,41
+Restaurant_430,Indiranagar,Beverages,3.4,2484,2500,35
+Restaurant_431,Marathahalli,"Italian, Desserts, Fast Food",4.4,3140,400,21
+Restaurant_432,Whitefield,"South Indian, Italian",3.4,3517,2000,24
+Restaurant_433,JP Nagar,"Desserts, Fast Food, Beverages",4.4,106,200,37
+Restaurant_434,HSR Layout,"Street Food, Beverages",3.2,3868,2000,22
+Restaurant_435,JP Nagar,Desserts,2.7,2718,1500,46
+Restaurant_436,JP Nagar,Fast Food,4.7,3346,2000,36
+Restaurant_437,JP Nagar,"South Indian, North Indian",3.4,466,200,35
+Restaurant_438,MG Road,"North Indian, Beverages",4.4,4378,1000,25
+Restaurant_439,Jayanagar,"Fast Food, Biryani",3.2,2997,1500,26
+Restaurant_440,Indiranagar,"Chinese, Beverages, Street Food",4.1,4098,700,33
+Restaurant_441,JP Nagar,"Biryani, South Indian, Italian",4.6,3894,700,57
+Restaurant_442,Indiranagar,"Street Food, Italian",2.6,1041,1500,59
+Restaurant_443,JP Nagar,"Biryani, Italian",4.5,217,400,34
+Restaurant_444,HSR Layout,"Beverages, North Indian",3.9,1947,1000,52
+Restaurant_445,Jayanagar,Fast Food,4.0,1156,1500,46
+Restaurant_446,Jayanagar,Chinese,3.8,4309,200,48
+Restaurant_447,Marathahalli,Italian,4.6,2574,300,56
+Restaurant_448,MG Road,"Desserts, Beverages, Italian",2.6,452,500,24
+Restaurant_449,Marathahalli,"Fast Food, Italian",3.1,4794,2000,48
+Restaurant_450,Marathahalli,"South Indian, North Indian, Beverages",4.6,842,1000,51
+Restaurant_451,Marathahalli,"Fast Food, Street Food",4.3,1471,200,25
+Restaurant_452,Marathahalli,"Desserts, Beverages",2.5,3526,700,21
+Restaurant_453,Marathahalli,Italian,3.7,1169,1500,25
+Restaurant_454,Whitefield,"Italian, Biryani, North Indian",3.8,396,1000,23
+Restaurant_455,Jayanagar,South Indian,3.5,2051,2500,48
+Restaurant_456,Marathahalli,"Biryani, Chinese",3.2,2563,2000,44
+Restaurant_457,JP Nagar,"Beverages, Street Food",4.1,1728,500,28
+Restaurant_458,Jayanagar,"South Indian, Desserts, North Indian",3.0,4785,700,22
+Restaurant_459,Jayanagar,"Beverages, South Indian",4.4,4060,1500,45
+Restaurant_460,Koramangala,"Desserts, South Indian",4.4,3419,2000,46
+Restaurant_461,Whitefield,"Biryani, Italian, South Indian",3.5,699,700,55
+Restaurant_462,Marathahalli,"Beverages, Fast Food, Italian",3.2,1179,2500,51
+Restaurant_463,Indiranagar,"Street Food, North Indian, Beverages",3.2,4998,500,20
+Restaurant_464,HSR Layout,"Italian, Fast Food",3.7,962,500,35
+Restaurant_465,MG Road,"South Indian, Fast Food",4.2,4889,2000,30
+Restaurant_466,JP Nagar,Biryani,3.4,4600,200,45
+Restaurant_467,Indiranagar,"Street Food, Beverages",4.0,3506,2000,59
+Restaurant_468,Whitefield,"Biryani, Beverages",3.4,3927,700,20
+Restaurant_469,HSR Layout,"South Indian, North Indian",3.2,4852,200,45
+Restaurant_470,Whitefield,"Fast Food, Street Food, Italian",2.6,2494,500,47
+Restaurant_471,JP Nagar,Desserts,2.5,1864,300,28
+Restaurant_472,Jayanagar,Desserts,3.0,3449,500,41
+Restaurant_473,HSR Layout,"Desserts, Chinese",3.5,3241,2000,27
+Restaurant_474,Jayanagar,"Desserts, Chinese, Street Food",4.5,2607,700,46
+Restaurant_475,JP Nagar,"Fast Food, Desserts, Chinese",4.4,3993,200,58
+Restaurant_476,Indiranagar,"Fast Food, Street Food, Chinese",3.1,2201,1500,38
+Restaurant_477,JP Nagar,"South Indian, Fast Food, Street Food",3.1,2645,200,44
+Restaurant_478,Indiranagar,"Street Food, South Indian, Desserts",3.0,666,2500,57
+Restaurant_479,HSR Layout,Chinese,3.3,3822,400,40
+Restaurant_480,HSR Layout,"Beverages, North Indian, Biryani",3.7,3350,400,43
+Restaurant_481,Marathahalli,"North Indian, Fast Food",3.6,3921,1000,43
+Restaurant_482,Whitefield,"Beverages, South Indian, Fast Food",3.0,1806,1000,38
+Restaurant_483,Marathahalli,"Biryani, Fast Food, Desserts",2.8,4373,1000,21
+Restaurant_484,Whitefield,"Desserts, Fast Food",2.5,1772,200,33
+Restaurant_485,Marathahalli,Desserts,2.9,4482,700,51
+Restaurant_486,Jayanagar,South Indian,4.2,3295,1000,51
+Restaurant_487,HSR Layout,Chinese,3.1,1595,2000,47
+Restaurant_488,Indiranagar,Biryani,3.6,3573,200,58
+Restaurant_489,Whitefield,"Fast Food, Biryani, Italian",3.9,2450,700,59
+Restaurant_490,JP Nagar,"North Indian, Desserts",4.6,4594,400,59
+Restaurant_491,Whitefield,"South Indian, Chinese, Beverages",4.6,4827,300,32
+Restaurant_492,Indiranagar,"Street Food, Chinese",4.3,3110,2000,31
+Restaurant_493,Marathahalli,"North Indian, Fast Food",2.6,3254,1500,27
+Restaurant_494,Whitefield,"North Indian, Street Food, Beverages",3.9,1050,1500,34
+Restaurant_495,MG Road,"Desserts, Beverages",4.4,3137,700,45
+Restaurant_496,Jayanagar,Chinese,2.5,2283,2500,31
+Restaurant_497,HSR Layout,"South Indian, Desserts, Biryani",3.8,3639,700,46
+Restaurant_498,Indiranagar,"Chinese, Biryani, North Indian",4.6,2124,300,37
+Restaurant_499,HSR Layout,"Street Food, Biryani, Desserts",3.6,1687,400,55
+Restaurant_500,MG Road,"Street Food, Fast Food",2.5,3104,500,46
+Restaurant_501,Whitefield,"Beverages, Street Food",2.5,1008,700,28
+Restaurant_502,Whitefield,"Beverages, South Indian",3.5,2294,400,58
+Restaurant_503,JP Nagar,"Chinese, Street Food, Biryani",2.9,1599,1500,20
+Restaurant_504,MG Road,"North Indian, Biryani, Street Food",4.1,1171,700,26
+Restaurant_505,Indiranagar,"Chinese, Biryani, North Indian",4.2,2530,700,45
+Restaurant_506,JP Nagar,South Indian,2.9,3865,1000,26
+Restaurant_507,Jayanagar,Chinese,4.6,4658,1500,26
+Restaurant_508,JP Nagar,"Fast Food, North Indian, Chinese",3.6,704,2000,27
+Restaurant_509,Koramangala,"South Indian, Beverages",2.8,4422,2500,35
+Restaurant_510,Indiranagar,"South Indian, Desserts, Fast Food",4.3,4873,500,22
+Restaurant_511,Koramangala,"South Indian, Italian, North Indian",4.4,3808,700,29
+Restaurant_512,MG Road,"Biryani, Beverages",4.0,3693,700,26
+Restaurant_513,Marathahalli,"Fast Food, North Indian, Biryani",4.5,1981,2000,40
+Restaurant_514,Koramangala,Fast Food,4.3,1513,2500,56
+Restaurant_515,Jayanagar,"Beverages, Fast Food, North Indian",4.6,3259,1500,50
+Restaurant_516,JP Nagar,"Biryani, North Indian, Italian",3.5,4228,700,42
+Restaurant_517,Marathahalli,"South Indian, Italian",4.3,3252,400,46
+Restaurant_518,JP Nagar,"Street Food, Biryani",4.9,1878,200,41
+Restaurant_519,Koramangala,Fast Food,4.2,1681,2500,58
+Restaurant_520,JP Nagar,Beverages,2.8,1092,700,46
+Restaurant_521,MG Road,"Desserts, Italian",3.7,1738,2500,23
+Restaurant_522,Marathahalli,"North Indian, Italian",3.9,3861,500,43
+Restaurant_523,MG Road,Italian,2.9,2152,700,42
+Restaurant_524,Koramangala,"Italian, South Indian, North Indian",4.8,1158,500,38
+Restaurant_525,MG Road,"South Indian, Desserts",2.9,263,300,22
+Restaurant_526,Jayanagar,"Desserts, South Indian, Fast Food",2.9,4112,200,46
+Restaurant_527,Koramangala,Desserts,4.7,3552,2000,22
+Restaurant_528,Koramangala,"Street Food, Chinese, South Indian",3.6,2785,500,47
+Restaurant_529,Koramangala,North Indian,2.7,4647,700,36
+Restaurant_530,Indiranagar,"Beverages, Italian, North Indian",3.9,3343,1000,50
+Restaurant_531,JP Nagar,"Street Food, Biryani, Italian",3.9,4194,2000,29
+Restaurant_532,Indiranagar,"Chinese, South Indian",2.7,3289,2000,41
+Restaurant_533,Indiranagar,"Beverages, North Indian",4.8,4318,1500,49
+Restaurant_534,Jayanagar,"Street Food, North Indian",3.8,2891,500,40
+Restaurant_535,Marathahalli,Fast Food,3.8,275,1000,55
+Restaurant_536,JP Nagar,"Italian, Fast Food",3.7,2350,500,42
+Restaurant_537,MG Road,"Chinese, Biryani",4.0,3158,1500,57
+Restaurant_538,Whitefield,Italian,3.1,3369,200,31
+Restaurant_539,Koramangala,"Desserts, Beverages, Italian",3.2,1014,700,44
+Restaurant_540,MG Road,Italian,3.7,2104,500,39
+Restaurant_541,Koramangala,"Street Food, South Indian",4.4,4727,1500,26
+Restaurant_542,Jayanagar,"South Indian, North Indian, Street Food",2.6,3281,2500,48
+Restaurant_543,Koramangala,"Italian, Chinese",3.9,4532,700,48
+Restaurant_544,Indiranagar,"South Indian, Beverages, Desserts",4.4,219,500,32
+Restaurant_545,JP Nagar,"Italian, Street Food, South Indian",2.9,897,2500,22
+Restaurant_546,Whitefield,"South Indian, Chinese",2.5,163,700,21
+Restaurant_547,HSR Layout,"Desserts, Chinese",3.3,3603,2500,35
+Restaurant_548,Koramangala,Chinese,3.9,424,2000,49
+Restaurant_549,MG Road,Biryani,2.8,3434,500,57
+Restaurant_550,Indiranagar,Fast Food,3.5,1294,1500,25
+Restaurant_551,HSR Layout,"Biryani, Fast Food, Chinese",3.8,3158,700,26
+Restaurant_552,Whitefield,"South Indian, Desserts",3.9,778,500,24
+Restaurant_553,HSR Layout,"Chinese, South Indian",3.2,992,700,26
+Restaurant_554,Indiranagar,"Desserts, Beverages, Street Food",3.5,3212,700,53
+Restaurant_555,JP Nagar,"Biryani, South Indian, Chinese",4.4,4684,2500,51
+Restaurant_556,JP Nagar,Street Food,4.8,3536,2500,32
+Restaurant_557,Marathahalli,Fast Food,4.6,2797,1000,49
+Restaurant_558,JP Nagar,"North Indian, Biryani",3.9,2220,500,44
+Restaurant_559,Marathahalli,Fast Food,3.5,1048,300,40
+Restaurant_560,HSR Layout,"Beverages, Desserts, South Indian",3.3,3942,400,40
+Restaurant_561,Jayanagar,"North Indian, Biryani",2.8,551,300,47
+Restaurant_562,MG Road,Italian,2.8,368,700,39
+Restaurant_563,MG Road,"Beverages, Biryani, North Indian",4.2,859,1000,53
+Restaurant_564,HSR Layout,"Street Food, Chinese",3.1,4532,700,24
+Restaurant_565,Koramangala,"Biryani, South Indian, Chinese",3.1,2554,300,37
+Restaurant_566,Koramangala,"Chinese, Beverages, Fast Food",4.9,4591,700,58
+Restaurant_567,JP Nagar,"Desserts, Street Food, North Indian",3.0,1841,2500,30
+Restaurant_568,MG Road,"North Indian, Biryani, Italian",2.9,1482,500,36
+Restaurant_569,MG Road,"Chinese, Beverages, Street Food",2.7,1446,300,41
+Restaurant_570,Marathahalli,"Chinese, Street Food",3.9,339,400,56
+Restaurant_571,Jayanagar,Street Food,4.0,4364,400,39
+Restaurant_572,Indiranagar,"Fast Food, Chinese, Italian",3.4,4248,2500,25
+Restaurant_573,Koramangala,"North Indian, Desserts, Street Food",3.8,4018,500,53
+Restaurant_574,MG Road,"Street Food, Desserts, Beverages",4.4,4732,200,33
+Restaurant_575,Marathahalli,"Biryani, North Indian, Chinese",4.5,1398,200,42
+Restaurant_576,Whitefield,"Street Food, Desserts",4.8,4195,1500,39
+Restaurant_577,Marathahalli,"Fast Food, Desserts, Biryani",4.5,729,1500,32
+Restaurant_578,Koramangala,"North Indian, Desserts",3.9,3245,300,51
+Restaurant_579,Koramangala,"South Indian, Italian, Desserts",2.9,4586,2500,45
+Restaurant_580,Marathahalli,Italian,2.7,2141,2500,33
+Restaurant_581,Indiranagar,Chinese,2.6,1110,700,55
+Restaurant_582,HSR Layout,"Fast Food, North Indian",4.1,682,400,27
+Restaurant_583,Koramangala,"Desserts, Biryani, Street Food",4.4,526,400,59
+Restaurant_584,Marathahalli,"Fast Food, Beverages",3.7,2542,400,41
+Restaurant_585,MG Road,"Biryani, Street Food",2.6,3680,1000,41
+Restaurant_586,Marathahalli,"South Indian, North Indian",3.8,791,500,35
+Restaurant_587,Jayanagar,"Beverages, Desserts, North Indian",4.7,3533,2000,46
+Restaurant_588,HSR Layout,Beverages,3.9,3568,700,29
+Restaurant_589,Whitefield,"North Indian, South Indian",4.4,2396,200,44
+Restaurant_590,Indiranagar,"Desserts, North Indian",4.4,4792,2500,50
+Restaurant_591,JP Nagar,"Fast Food, South Indian",4.7,1599,200,40
+Restaurant_592,Whitefield,"Street Food, Desserts, Italian",4.3,1511,1000,46
+Restaurant_593,HSR Layout,"Fast Food, Italian",4.3,3804,200,36
+Restaurant_594,HSR Layout,"Fast Food, Chinese",3.1,4328,400,52
+Restaurant_595,HSR Layout,Beverages,2.6,3090,700,50
+Restaurant_596,Whitefield,"Beverages, North Indian",3.7,1086,1500,45
+Restaurant_597,MG Road,"Italian, Desserts, South Indian",2.8,1110,2000,40
+Restaurant_598,HSR Layout,"Biryani, South Indian",4.8,512,2500,55
+Restaurant_599,Marathahalli,"Italian, Chinese, Beverages",3.2,1349,1000,20
+Restaurant_600,Whitefield,Biryani,4.5,3895,2500,23
+Restaurant_601,JP Nagar,"Desserts, Chinese, Biryani",3.4,633,2000,23
+Restaurant_602,HSR Layout,Desserts,3.3,1896,2500,45
+Restaurant_603,Marathahalli,"Italian, Chinese, South Indian",4.7,3360,500,23
+Restaurant_604,MG Road,"Italian, Fast Food",3.4,1060,2500,28
+Restaurant_605,Jayanagar,"Desserts, Biryani",3.4,3782,1500,49
+Restaurant_606,MG Road,"Beverages, North Indian, Street Food",2.8,3926,700,23
+Restaurant_607,JP Nagar,"Chinese, South Indian, North Indian",4.1,4028,700,24
+Restaurant_608,HSR Layout,"Chinese, South Indian, Biryani",3.2,1339,200,42
+Restaurant_609,JP Nagar,"Fast Food, Street Food",3.9,4124,300,35
+Restaurant_610,Whitefield,Biryani,3.9,3377,400,41
+Restaurant_611,Koramangala,Biryani,4.2,3961,2000,56
+Restaurant_612,HSR Layout,"Chinese, North Indian, Street Food",4.3,2507,1000,27
+Restaurant_613,Koramangala,"North Indian, Desserts, Biryani",3.7,1583,700,52
+Restaurant_614,Marathahalli,"Biryani, Beverages, Street Food",3.3,2644,200,57
+Restaurant_615,Jayanagar,"Chinese, Desserts, Italian",4.5,2778,2500,35
+Restaurant_616,Indiranagar,"Chinese, North Indian, Italian",3.2,1221,400,24
+Restaurant_617,JP Nagar,"Beverages, North Indian",3.7,785,400,35
+Restaurant_618,MG Road,"Desserts, North Indian, South Indian",3.5,1170,300,26
+Restaurant_619,Jayanagar,"Desserts, Biryani",4.6,2393,500,20
+Restaurant_620,HSR Layout,Biryani,3.5,2664,300,28
+Restaurant_621,Koramangala,Street Food,3.4,3550,2500,37
+Restaurant_622,MG Road,"North Indian, Street Food, Fast Food",4.2,4707,1500,22
+Restaurant_623,Koramangala,"Biryani, Chinese, Beverages",3.9,4645,2000,43
+Restaurant_624,Whitefield,"Italian, Chinese",2.8,1105,400,47
+Restaurant_625,Koramangala,Chinese,3.7,33,1000,29
+Restaurant_626,Whitefield,"Chinese, Fast Food",4.3,4729,1000,28
+Restaurant_627,Marathahalli,"Beverages, Italian",4.9,3566,200,32
+Restaurant_628,MG Road,"Street Food, Beverages, North Indian",4.0,1089,1000,54
+Restaurant_629,MG Road,"North Indian, Chinese",3.4,4328,400,42
+Restaurant_630,Indiranagar,North Indian,3.0,188,400,36
+Restaurant_631,HSR Layout,"Chinese, South Indian",4.6,2857,400,26
+Restaurant_632,Whitefield,Italian,4.5,1970,2000,35
+Restaurant_633,Indiranagar,"South Indian, Desserts, North Indian",3.1,1483,700,59
+Restaurant_634,Koramangala,"Chinese, Biryani, South Indian",3.0,4898,500,55
+Restaurant_635,Koramangala,"Desserts, North Indian",4.2,4989,2500,39
+Restaurant_636,Indiranagar,Desserts,3.3,1222,2500,43
+Restaurant_637,MG Road,"South Indian, Street Food",3.2,819,200,24
+Restaurant_638,Koramangala,Chinese,2.9,429,300,25
+Restaurant_639,JP Nagar,"Desserts, South Indian, Chinese",3.1,3669,2000,47
+Restaurant_640,Marathahalli,"North Indian, Biryani, Fast Food",3.5,3826,700,24
+Restaurant_641,Marathahalli,"Beverages, Street Food, Italian",4.3,1288,1500,58
+Restaurant_642,JP Nagar,Street Food,3.3,2533,200,57
+Restaurant_643,Indiranagar,"Italian, South Indian, North Indian",3.3,1450,700,21
+Restaurant_644,JP Nagar,Biryani,3.2,1350,400,58
+Restaurant_645,Whitefield,"Chinese, Biryani, South Indian",3.6,2231,300,40
+Restaurant_646,Whitefield,"Street Food, North Indian, Beverages",2.9,2402,300,59
+Restaurant_647,Indiranagar,South Indian,3.7,1371,2500,56
+Restaurant_648,JP Nagar,"Street Food, Beverages",4.2,601,500,37
+Restaurant_649,Whitefield,Desserts,2.6,536,500,31
+Restaurant_650,MG Road,Beverages,2.5,2513,1500,36
+Restaurant_651,JP Nagar,Fast Food,2.7,1302,300,56
+Restaurant_652,MG Road,Beverages,3.8,1664,400,57
+Restaurant_653,Whitefield,"Street Food, Biryani, Chinese",4.6,4916,400,34
+Restaurant_654,Marathahalli,Italian,2.5,197,1000,26
+Restaurant_655,Whitefield,"South Indian, Biryani, Beverages",4.7,2768,400,33
+Restaurant_656,MG Road,"Beverages, Street Food",2.8,538,700,20
+Restaurant_657,Jayanagar,"Street Food, Italian",4.5,443,500,57
+Restaurant_658,HSR Layout,"Fast Food, Desserts",3.7,3522,400,22
+Restaurant_659,Koramangala,"Italian, Chinese",4.1,1814,2000,56
+Restaurant_660,JP Nagar,Beverages,3.7,312,400,50
+Restaurant_661,Jayanagar,"North Indian, Desserts",3.6,4192,1000,32
+Restaurant_662,Whitefield,"Biryani, North Indian, Chinese",4.5,447,1500,37
+Restaurant_663,Marathahalli,"Biryani, Italian, Chinese",4.3,2598,1500,36
+Restaurant_664,Indiranagar,"North Indian, Biryani",3.7,842,300,36
+Restaurant_665,Whitefield,Fast Food,2.8,806,400,30
+Restaurant_666,Marathahalli,"North Indian, Biryani",2.8,569,500,39
+Restaurant_667,HSR Layout,Italian,4.4,3598,1500,29
+Restaurant_668,Whitefield,"South Indian, Street Food, Biryani",3.8,771,300,48
+Restaurant_669,MG Road,"North Indian, Chinese, Biryani",3.7,3584,400,53
+Restaurant_670,Indiranagar,"Biryani, Desserts, North Indian",4.1,3795,1500,36
+Restaurant_671,Marathahalli,"Biryani, Desserts, Beverages",4.6,2524,1500,32
+Restaurant_672,Marathahalli,"Beverages, Biryani",4.0,694,400,58
+Restaurant_673,Marathahalli,South Indian,4.3,4243,200,46
+Restaurant_674,HSR Layout,Fast Food,4.3,587,400,45
+Restaurant_675,Whitefield,Biryani,3.4,4815,700,47
+Restaurant_676,HSR Layout,"South Indian, Italian",3.2,237,1500,32
+Restaurant_677,JP Nagar,"Biryani, South Indian, North Indian",4.4,2338,500,31
+Restaurant_678,Koramangala,"South Indian, Street Food, Desserts",3.4,2741,200,47
+Restaurant_679,Koramangala,"Chinese, Street Food, Fast Food",4.7,837,1000,21
+Restaurant_680,JP Nagar,"Beverages, Chinese, Desserts",2.7,440,300,56
+Restaurant_681,Whitefield,"Biryani, South Indian",2.6,1073,400,53
+Restaurant_682,MG Road,"Desserts, Street Food",4.7,1719,500,42
+Restaurant_683,HSR Layout,"Chinese, Beverages, South Indian",4.1,1244,1000,48
+Restaurant_684,Indiranagar,"Biryani, Street Food",3.4,311,1000,54
+Restaurant_685,Marathahalli,"Fast Food, Beverages",4.3,1430,1500,30
+Restaurant_686,Marathahalli,"Street Food, Biryani, Fast Food",4.1,4638,700,52
+Restaurant_687,Whitefield,"South Indian, Biryani",3.8,778,1500,30
+Restaurant_688,MG Road,"North Indian, Beverages",2.7,1414,300,28
+Restaurant_689,Koramangala,"Desserts, Beverages, South Indian",4.4,453,200,33
+Restaurant_690,Koramangala,North Indian,4.6,3114,2000,28
+Restaurant_691,Marathahalli,"Beverages, Street Food",2.9,4365,200,58
+Restaurant_692,Whitefield,"Biryani, Chinese, Fast Food",4.5,3315,300,22
+Restaurant_693,HSR Layout,"Fast Food, North Indian",4.6,1548,1000,48
+Restaurant_694,Koramangala,"Street Food, Fast Food, Chinese",3.8,3940,200,38
+Restaurant_695,HSR Layout,"North Indian, Fast Food, Beverages",4.1,1341,400,55
+Restaurant_696,MG Road,"South Indian, Fast Food, Biryani",3.4,79,1500,51
+Restaurant_697,Koramangala,"Fast Food, South Indian",3.2,3445,2000,26
+Restaurant_698,Koramangala,Chinese,4.2,490,500,47
+Restaurant_699,Jayanagar,"North Indian, Fast Food",4.6,4104,400,37
+Restaurant_700,Koramangala,"Biryani, Fast Food, Desserts",4.1,3506,200,24
+Restaurant_701,JP Nagar,South Indian,3.7,2803,2500,42
+Restaurant_702,Indiranagar,Italian,2.9,2902,1000,41
+Restaurant_703,JP Nagar,"Fast Food, Beverages",2.6,1208,1000,45
+Restaurant_704,Whitefield,"Chinese, Fast Food, Italian",3.6,2382,2500,31
+Restaurant_705,Whitefield,"Italian, Fast Food",2.6,1902,200,59
+Restaurant_706,HSR Layout,"South Indian, Italian",3.9,1893,1000,38
+Restaurant_707,JP Nagar,South Indian,3.4,807,700,20
+Restaurant_708,JP Nagar,Chinese,4.3,27,1000,22
+Restaurant_709,JP Nagar,"Fast Food, Italian",3.2,53,2000,46
+Restaurant_710,MG Road,"Chinese, Italian, North Indian",3.9,164,700,37
+Restaurant_711,Koramangala,Street Food,3.8,4972,300,49
+Restaurant_712,Indiranagar,"Biryani, Fast Food, North Indian",2.5,3458,300,21
+Restaurant_713,HSR Layout,"Biryani, Beverages, North Indian",2.7,4848,700,24
+Restaurant_714,JP Nagar,"Desserts, North Indian",3.2,4090,400,48
+Restaurant_715,JP Nagar,"Biryani, Italian",4.6,1435,400,52
+Restaurant_716,Jayanagar,"South Indian, Beverages",2.9,4330,2000,39
+Restaurant_717,HSR Layout,"Biryani, Fast Food, Beverages",4.2,4322,1500,49
+Restaurant_718,JP Nagar,"Biryani, Beverages, South Indian",4.8,3649,200,24
+Restaurant_719,HSR Layout,"Street Food, Desserts, Fast Food",4.4,4136,700,40
+Restaurant_720,Koramangala,Fast Food,3.1,1902,2500,34
+Restaurant_721,Jayanagar,Beverages,4.7,907,500,39
+Restaurant_722,HSR Layout,"North Indian, Biryani",2.7,3434,200,27
+Restaurant_723,Indiranagar,"Desserts, Fast Food",3.6,4550,2000,50
+Restaurant_724,Indiranagar,"Fast Food, Italian, South Indian",4.6,1268,700,31
+Restaurant_725,Whitefield,"Italian, Fast Food, Desserts",4.0,2025,300,40
+Restaurant_726,Jayanagar,Beverages,3.5,4843,200,49
+Restaurant_727,Jayanagar,"North Indian, Beverages, Biryani",3.2,1712,400,46
+Restaurant_728,Whitefield,Street Food,3.4,883,2500,45
+Restaurant_729,HSR Layout,"Street Food, North Indian, Beverages",3.7,575,200,52
+Restaurant_730,Jayanagar,"Biryani, Chinese",3.3,2028,500,45
+Restaurant_731,Indiranagar,"North Indian, Desserts",4.8,1895,2000,45
+Restaurant_732,Indiranagar,Italian,4.7,2133,2000,55
+Restaurant_733,JP Nagar,Chinese,4.6,4652,2000,59
+Restaurant_734,Koramangala,"Fast Food, Desserts, Street Food",3.5,2324,2000,20
+Restaurant_735,Jayanagar,"Chinese, North Indian",4.2,4422,500,34
+Restaurant_736,HSR Layout,"Italian, South Indian, Desserts",4.7,3893,2000,20
+Restaurant_737,Whitefield,Street Food,4.5,3202,2500,30
+Restaurant_738,Whitefield,"Street Food, Fast Food",3.5,1869,1500,21
+Restaurant_739,HSR Layout,"Chinese, South Indian, Desserts",2.8,34,300,20
+Restaurant_740,MG Road,"Desserts, Chinese, Italian",2.7,3513,2500,50
+Restaurant_741,Marathahalli,"Desserts, Chinese",3.9,4265,2000,35
+Restaurant_742,Koramangala,Fast Food,4.0,1147,700,41
+Restaurant_743,Whitefield,"Fast Food, North Indian, Biryani",4.5,1199,400,37
+Restaurant_744,Jayanagar,"Chinese, Fast Food",3.2,4808,1500,36
+Restaurant_745,Koramangala,"Fast Food, Italian",2.9,4106,300,49
+Restaurant_746,Jayanagar,"Italian, Street Food, Beverages",3.4,3167,400,29
+Restaurant_747,MG Road,"Street Food, Beverages, South Indian",3.3,2377,2500,54
+Restaurant_748,Indiranagar,Italian,2.8,4487,500,40
+Restaurant_749,Koramangala,"Fast Food, Chinese",4.1,1751,500,35
+Restaurant_750,JP Nagar,"South Indian, North Indian, Beverages",3.7,3698,400,25
+Restaurant_751,Whitefield,Italian,4.2,3756,700,22
+Restaurant_752,Koramangala,"Street Food, South Indian",3.3,907,400,40
+Restaurant_753,Koramangala,"Beverages, Chinese, Italian",3.3,4033,2500,32
+Restaurant_754,Koramangala,"Biryani, South Indian, Desserts",3.6,726,400,37
+Restaurant_755,Marathahalli,"Italian, North Indian",4.6,3977,300,43
+Restaurant_756,Koramangala,Chinese,2.6,4031,700,46
+Restaurant_757,Jayanagar,"Fast Food, Italian, North Indian",4.4,3225,1000,23
+Restaurant_758,Indiranagar,"Desserts, Street Food, North Indian",3.4,400,200,41
+Restaurant_759,MG Road,Street Food,4.6,3894,1000,43
+Restaurant_760,HSR Layout,"Fast Food, Street Food",4.4,1709,400,59
+Restaurant_761,Koramangala,"Street Food, Fast Food, Chinese",3.3,3047,500,29
+Restaurant_762,Whitefield,"Fast Food, Biryani, Street Food",4.2,242,1000,21
+Restaurant_763,Koramangala,"Chinese, Fast Food",2.9,1936,2000,59
+Restaurant_764,Whitefield,Beverages,4.7,3141,2500,25
+Restaurant_765,Jayanagar,"Italian, Street Food, Fast Food",3.5,3316,1000,37
+Restaurant_766,Whitefield,"Desserts, Biryani",3.6,2734,1500,36
+Restaurant_767,JP Nagar,Fast Food,4.2,4811,700,57
+Restaurant_768,HSR Layout,Chinese,4.5,243,2500,42
+Restaurant_769,Indiranagar,"Italian, Chinese",3.1,1401,500,49
+Restaurant_770,Whitefield,"Fast Food, North Indian",4.1,2902,1000,40
+Restaurant_771,Whitefield,"Chinese, Desserts",3.4,1265,700,29
+Restaurant_772,Indiranagar,Biryani,3.4,2548,200,32
+Restaurant_773,HSR Layout,Biryani,4.2,3700,700,31
+Restaurant_774,Koramangala,"Desserts, Fast Food",3.4,899,700,28
+Restaurant_775,Whitefield,Biryani,3.3,4697,2500,23
+Restaurant_776,Indiranagar,"Chinese, South Indian, North Indian",4.5,755,200,58
+Restaurant_777,JP Nagar,"Beverages, Chinese",2.7,1729,700,43
+Restaurant_778,JP Nagar,"Desserts, Beverages",4.1,437,1500,53
+Restaurant_779,Jayanagar,"Italian, Biryani, Desserts",3.1,741,1000,58
+Restaurant_780,Indiranagar,Beverages,2.5,809,1000,24
+Restaurant_781,Jayanagar,Street Food,2.9,4307,1500,34
+Restaurant_782,JP Nagar,Desserts,4.0,845,1000,23
+Restaurant_783,HSR Layout,"Beverages, Desserts, North Indian",4.2,144,700,58
+Restaurant_784,Koramangala,"North Indian, Beverages",2.6,2548,700,27
+Restaurant_785,Indiranagar,South Indian,2.6,3728,2500,43
+Restaurant_786,MG Road,Fast Food,4.7,50,2000,47
+Restaurant_787,JP Nagar,Desserts,2.7,3377,500,46
+Restaurant_788,JP Nagar,Street Food,4.6,2425,500,20
+Restaurant_789,MG Road,"North Indian, Beverages, Street Food",3.0,2050,700,53
+Restaurant_790,Marathahalli,Fast Food,4.3,4349,400,36
+Restaurant_791,JP Nagar,"Chinese, Italian",3.2,2959,2000,56
+Restaurant_792,Whitefield,"Biryani, Chinese, Italian",4.6,4271,1500,57
+Restaurant_793,HSR Layout,"Chinese, Desserts, Beverages",4.2,3476,700,45
+Restaurant_794,Indiranagar,Italian,3.5,3098,400,43
+Restaurant_795,MG Road,North Indian,2.7,4833,700,58
+Restaurant_796,Whitefield,"Beverages, Chinese, Street Food",4.3,1125,400,40
+Restaurant_797,MG Road,"Biryani, Chinese",4.0,4588,700,49
+Restaurant_798,Indiranagar,"Italian, North Indian",2.5,2600,200,32
+Restaurant_799,Jayanagar,Desserts,2.5,3583,1000,56
+Restaurant_800,Indiranagar,"Beverages, Biryani",4.4,2988,500,22
+Restaurant_801,Marathahalli,"Biryani, Chinese",3.1,2457,500,51
+Restaurant_802,Indiranagar,"Desserts, Street Food, Italian",4.0,1240,2000,54
+Restaurant_803,Indiranagar,"Chinese, Italian",3.6,2676,300,38
+Restaurant_804,Marathahalli,Desserts,4.6,4985,500,33
+Restaurant_805,HSR Layout,North Indian,4.7,4935,300,41
+Restaurant_806,JP Nagar,"Chinese, Beverages, Street Food",4.9,4864,200,36
+Restaurant_807,Indiranagar,"Desserts, Fast Food",2.9,4268,400,23
+Restaurant_808,Marathahalli,"North Indian, Beverages",4.6,2604,2000,59
+Restaurant_809,Whitefield,"North Indian, Italian",3.1,3440,1000,38
+Restaurant_810,Jayanagar,"South Indian, Chinese, Italian",3.9,2927,1500,56
+Restaurant_811,Jayanagar,"Italian, Street Food",3.7,2962,300,21
+Restaurant_812,Indiranagar,"Desserts, Beverages, South Indian",2.5,2005,1000,34
+Restaurant_813,HSR Layout,"South Indian, Chinese, Fast Food",4.7,3901,2000,21
+Restaurant_814,HSR Layout,"South Indian, North Indian, Fast Food",2.7,316,2000,30
+Restaurant_815,Whitefield,"Chinese, Desserts",4.2,1372,500,42
+Restaurant_816,Indiranagar,South Indian,4.4,2112,1000,29
+Restaurant_817,Jayanagar,"North Indian, Chinese",4.4,3040,700,22
+Restaurant_818,HSR Layout,"Chinese, South Indian, Italian",2.8,342,2500,24
+Restaurant_819,Indiranagar,"Fast Food, North Indian, South Indian",3.6,2762,2000,22
+Restaurant_820,MG Road,"Beverages, Street Food",4.5,252,300,57
+Restaurant_821,HSR Layout,"Italian, Street Food",3.2,1894,1500,32
+Restaurant_822,Marathahalli,"Biryani, Chinese, Beverages",3.6,1442,1500,38
+Restaurant_823,MG Road,Chinese,3.2,2560,200,59
+Restaurant_824,JP Nagar,"Desserts, Biryani",3.6,312,200,54
+Restaurant_825,HSR Layout,"Biryani, Beverages",4.6,4340,500,43
+Restaurant_826,Jayanagar,"Fast Food, Street Food, Biryani",3.6,3119,700,43
+Restaurant_827,Koramangala,North Indian,3.8,2196,500,36
+Restaurant_828,MG Road,"Biryani, Street Food",3.5,4300,1500,59
+Restaurant_829,JP Nagar,Desserts,3.6,1560,400,29
+Restaurant_830,Whitefield,"Biryani, Chinese, Desserts",2.5,1802,1500,21
+Restaurant_831,Whitefield,"Street Food, North Indian, Chinese",3.2,656,2000,42
+Restaurant_832,Jayanagar,"Italian, North Indian, Desserts",3.5,4666,1000,25
+Restaurant_833,HSR Layout,"North Indian, Chinese, Fast Food",4.0,722,1000,21
+Restaurant_834,Indiranagar,"Desserts, Biryani, South Indian",3.6,4518,2000,40
+Restaurant_835,HSR Layout,"Chinese, Fast Food",3.3,547,2000,54
+Restaurant_836,Jayanagar,"Biryani, North Indian, South Indian",3.4,244,1500,48
+Restaurant_837,Whitefield,Fast Food,3.1,2406,1000,26
+Restaurant_838,HSR Layout,"Fast Food, Street Food",4.7,1514,1000,48
+Restaurant_839,Whitefield,"Chinese, South Indian",3.8,1384,1000,56
+Restaurant_840,MG Road,Street Food,2.5,4521,2000,42
+Restaurant_841,JP Nagar,Biryani,2.5,1919,200,52
+Restaurant_842,Indiranagar,"Chinese, South Indian, North Indian",4.8,925,700,27
+Restaurant_843,MG Road,South Indian,3.0,3968,400,31
+Restaurant_844,Whitefield,"Biryani, Desserts, Fast Food",4.4,90,2000,29
+Restaurant_845,Whitefield,"Italian, Street Food, Beverages",2.6,2093,1000,34
+Restaurant_846,Koramangala,"Fast Food, Street Food, Chinese",4.7,2698,300,43
+Restaurant_847,Koramangala,Desserts,4.6,1700,1500,45
+Restaurant_848,MG Road,Italian,3.9,766,1500,58
+Restaurant_849,Marathahalli,"Street Food, Fast Food, Biryani",2.5,2680,700,22
+Restaurant_850,MG Road,"Desserts, North Indian, South Indian",3.1,3761,2000,21
+Restaurant_851,Koramangala,"Chinese, Street Food, South Indian",3.5,3562,700,25
+Restaurant_852,Whitefield,"Beverages, North Indian, Street Food",3.6,477,200,40
+Restaurant_853,Jayanagar,"Street Food, Desserts, Biryani",3.2,1504,2500,28
+Restaurant_854,MG Road,"Fast Food, Italian",2.6,1029,500,29
+Restaurant_855,Whitefield,"Chinese, Desserts",3.9,911,300,55
+Restaurant_856,Jayanagar,"North Indian, Street Food",3.8,682,500,22
+Restaurant_857,Jayanagar,"Chinese, Beverages, Desserts",3.2,448,2500,43
+Restaurant_858,Koramangala,"North Indian, Italian",2.6,4232,300,41
+Restaurant_859,MG Road,"Beverages, South Indian",4.9,2086,500,33
+Restaurant_860,HSR Layout,"Chinese, Fast Food, North Indian",3.7,454,300,46
+Restaurant_861,Indiranagar,"Biryani, Chinese, Beverages",4.3,975,700,52
+Restaurant_862,Koramangala,"Fast Food, Italian, North Indian",3.6,3800,400,41
+Restaurant_863,Koramangala,Street Food,2.6,473,300,48
+Restaurant_864,HSR Layout,Biryani,3.2,2208,2500,38
+Restaurant_865,Indiranagar,"North Indian, South Indian, Italian",3.3,2297,700,38
+Restaurant_866,Whitefield,Italian,4.5,3775,700,25
+Restaurant_867,Marathahalli,"Beverages, South Indian",4.1,3186,200,38
+Restaurant_868,MG Road,North Indian,3.2,4018,1000,32
+Restaurant_869,Marathahalli,"Street Food, Beverages, North Indian",4.8,3514,1500,45
+Restaurant_870,Whitefield,"Chinese, South Indian, Fast Food",3.3,922,200,41
+Restaurant_871,JP Nagar,"Fast Food, South Indian",4.9,506,2500,40
+Restaurant_872,Koramangala,"North Indian, Biryani, Chinese",4.9,1473,2000,55
+Restaurant_873,Indiranagar,"Fast Food, Street Food, Biryani",3.0,4263,2000,21
+Restaurant_874,Koramangala,"Biryani, Desserts",3.3,4277,1500,49
+Restaurant_875,Jayanagar,"Beverages, Italian, Chinese",3.7,503,700,46
+Restaurant_876,Koramangala,Chinese,4.1,1436,400,26
+Restaurant_877,Koramangala,Chinese,3.8,1702,2500,39
+Restaurant_878,Whitefield,"Biryani, Beverages, Fast Food",4.8,1803,1500,50
+Restaurant_879,Whitefield,South Indian,4.2,2733,2000,42
+Restaurant_880,Whitefield,Fast Food,3.0,668,1000,32
+Restaurant_881,Marathahalli,"Desserts, Biryani",2.8,4771,700,36
+Restaurant_882,Jayanagar,Beverages,4.2,4472,2000,23
+Restaurant_883,JP Nagar,"Italian, Beverages, Fast Food",2.9,559,400,33
+Restaurant_884,JP Nagar,"North Indian, Italian, Beverages",4.4,652,1500,39
+Restaurant_885,Whitefield,"South Indian, Beverages, Street Food",3.2,4360,300,32
+Restaurant_886,Indiranagar,"North Indian, Street Food, Biryani",3.3,217,400,22
+Restaurant_887,Marathahalli,Street Food,2.5,2507,300,45
+Restaurant_888,HSR Layout,"Italian, Street Food",4.2,4200,700,45
+Restaurant_889,Indiranagar,Italian,2.8,1893,1500,37
+Restaurant_890,MG Road,"Biryani, North Indian",4.4,2896,200,51
+Restaurant_891,MG Road,Italian,3.7,487,2500,33
+Restaurant_892,Indiranagar,"Beverages, North Indian, Fast Food",4.4,771,200,22
+Restaurant_893,Whitefield,"Italian, South Indian, Chinese",3.9,199,200,20
+Restaurant_894,HSR Layout,"Chinese, Street Food, Italian",2.7,765,2000,45
+Restaurant_895,HSR Layout,Chinese,4.3,1456,1000,43
+Restaurant_896,Marathahalli,"Chinese, Biryani, South Indian",2.7,4941,1000,54
+Restaurant_897,HSR Layout,"Street Food, South Indian",3.6,1673,2500,33
+Restaurant_898,MG Road,South Indian,2.9,1845,500,22
+Restaurant_899,Jayanagar,Desserts,4.3,4238,2000,32
+Restaurant_900,Whitefield,Italian,4.7,4160,500,33
+Restaurant_901,HSR Layout,North Indian,3.8,4070,300,40
+Restaurant_902,Marathahalli,"North Indian, Biryani",3.8,4615,2000,45
+Restaurant_903,MG Road,Italian,4.3,4775,1500,22
+Restaurant_904,Jayanagar,Biryani,2.5,3622,500,59
+Restaurant_905,Koramangala,Street Food,4.7,1699,2500,23
+Restaurant_906,Koramangala,"Beverages, Fast Food, Street Food",3.0,1326,2500,55
+Restaurant_907,Jayanagar,"Desserts, Biryani",4.9,4839,2000,20
+Restaurant_908,MG Road,"Beverages, Biryani",4.3,3196,200,59
+Restaurant_909,Marathahalli,"Street Food, Beverages, Biryani",4.4,4030,1500,52
+Restaurant_910,Jayanagar,"Chinese, Beverages, Biryani",4.1,4364,700,26
+Restaurant_911,Whitefield,South Indian,3.6,1155,1500,30
+Restaurant_912,Whitefield,"South Indian, Italian",3.9,4404,2500,46
+Restaurant_913,Koramangala,Beverages,2.6,570,300,33
+Restaurant_914,HSR Layout,"Biryani, Street Food, Italian",4.0,1922,500,41
+Restaurant_915,Marathahalli,"Desserts, Italian, Biryani",4.0,1874,500,35
+Restaurant_916,Koramangala,"Italian, Beverages, Biryani",4.6,306,300,31
+Restaurant_917,HSR Layout,"South Indian, Italian",3.7,2419,400,29
+Restaurant_918,HSR Layout,"Chinese, Desserts",2.7,2646,2000,43
+Restaurant_919,JP Nagar,"Chinese, Italian",3.2,1471,2500,37
+Restaurant_920,Whitefield,"North Indian, Chinese, Italian",4.1,4302,1000,41
+Restaurant_921,MG Road,Street Food,3.1,2278,300,28
+Restaurant_922,Indiranagar,"North Indian, Fast Food",3.2,1004,300,36
+Restaurant_923,MG Road,Chinese,4.5,17,1500,57
+Restaurant_924,Indiranagar,"Chinese, Fast Food",3.9,2601,2000,59
+Restaurant_925,Jayanagar,"Desserts, Italian, Biryani",3.7,2525,2000,32
+Restaurant_926,Whitefield,Street Food,3.3,4425,1000,56
+Restaurant_927,HSR Layout,"Street Food, Fast Food, Beverages",4.3,1427,2000,25
+Restaurant_928,Marathahalli,"North Indian, Chinese, Fast Food",3.2,2326,200,40
+Restaurant_929,Indiranagar,"Street Food, Fast Food",4.3,3942,2500,55
+Restaurant_930,MG Road,"Fast Food, North Indian, South Indian",2.7,1297,200,26
+Restaurant_931,HSR Layout,"Italian, Street Food",4.6,2854,400,55
+Restaurant_932,Indiranagar,Italian,3.7,1128,2500,44
+Restaurant_933,Indiranagar,"Biryani, North Indian",3.6,562,700,30
+Restaurant_934,JP Nagar,"Street Food, Beverages",4.0,670,2500,33
+Restaurant_935,Indiranagar,Fast Food,4.0,725,2500,48
+Restaurant_936,Marathahalli,"South Indian, Biryani",2.8,3595,1000,29
+Restaurant_937,Whitefield,"Desserts, Chinese, North Indian",4.3,3771,200,24
+Restaurant_938,Marathahalli,South Indian,3.2,2539,1500,27
+Restaurant_939,Koramangala,Italian,4.7,3980,1000,24
+Restaurant_940,HSR Layout,Beverages,4.5,3417,2500,43
+Restaurant_941,Whitefield,"Beverages, Italian",3.3,1468,1500,59
+Restaurant_942,JP Nagar,"North Indian, Beverages",4.4,3277,500,45
+Restaurant_943,Whitefield,"Desserts, Street Food",3.4,864,1500,25
+Restaurant_944,Whitefield,"Street Food, Biryani",2.7,4770,300,35
+Restaurant_945,MG Road,"North Indian, Fast Food",4.8,3547,1000,55
+Restaurant_946,Whitefield,"Fast Food, Biryani, Beverages",4.1,1907,1000,31
+Restaurant_947,JP Nagar,South Indian,3.6,282,300,30
+Restaurant_948,Marathahalli,"Chinese, Italian, Biryani",3.5,4097,500,22
+Restaurant_949,Whitefield,"Biryani, North Indian, Street Food",3.3,1282,2000,56
+Restaurant_950,Jayanagar,"Desserts, Fast Food, Beverages",4.9,4384,2000,25
+Restaurant_951,HSR Layout,"North Indian, Desserts",2.8,4029,2000,38
+Restaurant_952,Whitefield,Italian,3.3,825,2000,37
+Restaurant_953,HSR Layout,"Italian, Fast Food, Desserts",3.7,4381,200,35
+Restaurant_954,Jayanagar,"Desserts, Italian, South Indian",3.6,932,300,42
+Restaurant_955,Jayanagar,"Street Food, Chinese, Biryani",3.6,4747,500,56
+Restaurant_956,HSR Layout,Beverages,2.9,4610,2500,28
+Restaurant_957,Indiranagar,Italian,2.8,4877,400,22
+Restaurant_958,Koramangala,"Desserts, Chinese, Fast Food",3.1,1274,1000,27
+Restaurant_959,MG Road,Chinese,4.7,3734,1500,57
+Restaurant_960,Indiranagar,South Indian,2.8,2797,2000,23
+Restaurant_961,Indiranagar,Biryani,4.3,2732,1500,31
+Restaurant_962,Marathahalli,"Biryani, South Indian",4.3,4233,400,50
+Restaurant_963,MG Road,"Italian, Chinese, Street Food",4.4,2560,1000,44
+Restaurant_964,MG Road,Chinese,4.6,2959,700,35
+Restaurant_965,Indiranagar,"Chinese, Biryani",3.1,1683,500,33
+Restaurant_966,Whitefield,"Desserts, Beverages",3.0,4597,200,32
+Restaurant_967,Marathahalli,"Street Food, Chinese, Fast Food",3.6,3102,1500,26
+Restaurant_968,Marathahalli,Street Food,3.1,2848,2000,31
+Restaurant_969,Jayanagar,"North Indian, Fast Food",4.3,1676,300,56
+Restaurant_970,JP Nagar,Chinese,4.0,4521,1500,23
+Restaurant_971,MG Road,Italian,4.6,2205,1000,21
+Restaurant_972,Indiranagar,"Desserts, Street Food",2.7,1394,700,54
+Restaurant_973,Jayanagar,"Street Food, Desserts, Beverages",4.7,4413,500,22
+Restaurant_974,HSR Layout,"Desserts, Italian, Street Food",3.2,3964,300,23
+Restaurant_975,Koramangala,Italian,3.7,2909,1000,57
+Restaurant_976,JP Nagar,South Indian,3.6,70,700,31
+Restaurant_977,JP Nagar,"Fast Food, Chinese",4.3,3957,300,38
+Restaurant_978,JP Nagar,"Fast Food, Biryani",3.5,2300,1500,29
+Restaurant_979,Marathahalli,Street Food,4.8,482,1000,20
+Restaurant_980,HSR Layout,"Desserts, Biryani",4.7,968,2500,36
+Restaurant_981,JP Nagar,"South Indian, North Indian",4.6,542,700,35
+Restaurant_982,HSR Layout,"South Indian, Street Food, Beverages",2.7,503,2500,28
+Restaurant_983,Whitefield,"North Indian, Fast Food, Desserts",4.6,91,2500,28
+Restaurant_984,JP Nagar,"Desserts, North Indian",4.4,4984,200,28
+Restaurant_985,Koramangala,"Desserts, Beverages",2.7,2980,700,31
+Restaurant_986,HSR Layout,Beverages,2.8,21,2500,34
+Restaurant_987,HSR Layout,"South Indian, North Indian, Biryani",2.7,4554,1500,21
+Restaurant_988,Koramangala,Street Food,2.5,771,1000,30
+Restaurant_989,JP Nagar,South Indian,3.8,3195,1000,30
+Restaurant_990,Koramangala,Italian,4.8,35,1500,27
+Restaurant_991,HSR Layout,"Beverages, Street Food, North Indian",3.6,1816,200,51
+Restaurant_992,Koramangala,"Chinese, Street Food",3.8,4167,500,25
+Restaurant_993,HSR Layout,"Italian, Beverages",4.8,4334,200,39
+Restaurant_994,HSR Layout,"Fast Food, Desserts",3.1,4712,1000,58
+Restaurant_995,Whitefield,"Fast Food, Biryani, North Indian",4.6,3669,500,54
+Restaurant_996,Indiranagar,"Biryani, Chinese, North Indian",3.8,1535,200,27
+Restaurant_997,HSR Layout,"Street Food, Desserts, Chinese",3.9,770,2500,53
+Restaurant_998,JP Nagar,"Biryani, North Indian, Italian",3.3,604,500,38
+Restaurant_999,Jayanagar,"Street Food, Chinese",3.8,1065,1000,26
